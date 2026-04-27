@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.so
+.env
+*.db
+*.log
+mcp*.log
+audit.db
+lib/*/
+!lib/audit.py
